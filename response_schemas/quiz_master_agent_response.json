@@ -1,0 +1,75 @@
+{
+  "agent_name": "Quiz Master Agent",
+  "agent_id": "698c05d9119e6354c3ba6509",
+  "agent_purpose": "assistant",
+  "description": "Generates quiz questions with AI-generated images for an image-based quiz application. Returns structured quiz data including question, multiple-choice options, correct answer, explanation, and a generated image URL.",
+  "response_schema": {
+    "question": "string",
+    "image_description": "string",
+    "options": [
+      {
+        "id": "string",
+        "text": "string"
+      }
+    ],
+    "correct_answer": "string",
+    "explanation": "string",
+    "current_score": "string",
+    "question_number": "number"
+  },
+  "example_response": {
+    "question": "Which fruit is located second from the left on the table in the image?",
+    "image_description": "A brightly colored illustration showing a table with four different fruits: an apple on the far left, followed by a banana, then an orange, and a bunch of grapes on the far right. Each fruit is clearly separated from each other.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Apple"
+      },
+      {
+        "id": "B",
+        "text": "Banana"
+      },
+      {
+        "id": "C",
+        "text": "Orange"
+      },
+      {
+        "id": "D",
+        "text": "Grapes"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "The banana is positioned second from the left, immediately next to the apple, as easily seen in the arrangement of the four fruits in the image.",
+    "current_score": "0/1",
+    "question_number": 1
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-11T04:32:12.521301",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "question": "Which fruit is located second from the left on the table in the image?",
+    "image_description": "A brightly colored illustration showing a table with four different fruits: an apple on the far left, followed by a banana, then an orange, and a bunch of grapes on the far right. Each fruit is clearly separated from each other.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Apple"
+      },
+      {
+        "id": "B",
+        "text": "Banana"
+      },
+      {
+        "id": "C",
+        "text": "Orange"
+      },
+      {
+        "id": "D",
+        "text": "Grapes"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "The banana is positioned second from the left, immediately next to the apple, as easily seen in the arrangement of the four fruits in the image.",
+    "current_score": "0/1",
+    "question_number": 1
+  }
+}
